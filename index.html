@@ -2,65 +2,75 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Short Video File Guide: Formats, Sizes and Fixes</title>
-<meta name="description" content="A one page reference for short vertical videos: which file to choose, how big it will be, what plays where and how to fix common problems.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tiktok video downloader guide by TikNova</title>
+<meta name="description" content="Learn how to save public TikTok videos in MP4, audio in MP3 and photo posts, with clear steps, format advice and creator rights guidance.">
 <link rel="canonical" href="https://tiknova.github.io/">
-<link rel="icon" href="icon.png">
-<meta property="og:type" content="article"><meta property="og:title" content="Short Video File Guide: Formats, Sizes and Fixes"><meta property="og:description" content="A one page reference for short vertical videos: which file to choose, how big it will be, what plays where and how to fix common problems."><meta property="og:url" content="https://tiknova.github.io/"><meta property="og:image" content="https://tiknova.github.io/icon.png">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Short Video File Guide: Formats, Sizes and Fixes", "description": "A one page reference for short vertical videos: which file to choose, how big it will be, what plays where and how to fix common problems.", "url": "https://tiknova.github.io/", "datePublished": "2026-12-20", "author": {"@type": "Organization", "name": "TikNova", "url": "https://www.tiknova.digital/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is a higher resolution always better?", "acceptedAnswer": {"@type": "Answer", "text": "No. With too few bits a large picture looks worse than a small one. Compare the bitrate as well."}}, {"@type": "Question", "name": "Does converting MP4 to another format improve it?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each conversion loses a little. Convert only when a device refuses the file."}}, {"@type": "Question", "name": "How many clips fit on a phone?", "acceptedAnswer": {"@type": "Answer", "text": "At 1000 kbit/s a clip of 30 seconds needs 3.8 MB, so one gigabyte holds about 260 of them."}}]}]</script>
+<link rel="icon" href="TikNova-LinkedIn-Logo.png">
 <style>
-*{box-sizing:border-box}body{margin:0;font:17px/1.65 system-ui,sans-serif;color:#3a0d12;background:#fffaf0}
-header{background:#ffc91a;padding:40px 20px 32px}header>div,main,footer{max-width:820px;margin:auto}
-header img{width:56px;height:56px;border-radius:50%}h1{font-size:clamp(28px,6vw,44px);line-height:1.15;margin:14px 0 10px}.lead{margin:0;font-size:19px}
-main{padding:12px 20px 40px}h2{margin:38px 0 10px;font-size:26px;line-height:1.25}h3{margin:22px 0 4px}a{color:#b3230a;font-weight:700}
-.t{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff}th,td{border:1px solid #ecd9b0;padding:10px 12px;text-align:left;vertical-align:top}th{background:#fff0c2}
-code{background:#fff0c2;padding:2px 6px;border-radius:5px}dt{font-weight:700;margin-top:12px}dd{margin:0}footer{padding:20px;border-top:1px solid #ecd9b0;font-size:15px}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.65;color:#17202a;background:#f7f9fb}
+header{background:#fff;border-bottom:1px solid #dfe6ec;padding:36px 20px 28px}
+.wrap{max-width:820px;margin:auto}
+.logo{width:180px;max-width:70%;height:auto;display:block}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.12;margin:22px 0 12px}
+h2{font-size:26px;line-height:1.25;margin:38px 0 10px}
+h3{font-size:20px;margin:24px 0 6px}
+main{padding:10px 20px 44px}
+.lead{font-size:19px;margin:0}
+a{color:#b3230a;font-weight:700}
+.card{background:#fff;border:1px solid #dfe6ec;border-radius:14px;padding:18px 22px;margin:22px 0}
+footer{border-top:1px solid #dfe6ec;padding:22px 20px;color:#52616e;font-size:15px}
 </style>
 </head>
 <body>
-<header><div><img src="icon.png" alt="TikNova logo"><h1>Short Video File Guide: Formats, Sizes and Fixes</h1><p class="lead">A reference page for people who work with short vertical videos: which file to take, how large it will be, what plays where, and what to do when it does not.</p></div></header>
-<main>
-<h2>Which file should I take?</h2>
-<div class="t"><table><tr><th>You want to</th><th>Take</th><th>Why</th></tr>
-<tr><td>Play it on any device</td><td>MP4 with H.264</td><td>Opens nearly everywhere</td></tr>
-<tr><td>Keep the best picture</td><td>The HD file, often H.265</td><td>More detail at a smaller size</td></tr>
-<tr><td>Show it in a presentation</td><td>MP4 with H.264</td><td>Older computers may not show H.265</td></tr>
-<tr><td>Listen only</td><td>MP3 or M4A</td><td>Small, plays with the screen locked</td></tr>
-<tr><td>Edit it again</td><td>Your own original</td><td>Every published copy has lost detail already</td></tr></table></div>
-<h2>How big will it be?</h2>
-<p>Size depends on the bitrate and the length: <code>megabytes = kbit/s x seconds / 8000</code>. Movement costs more than length, so two clips of the same length can differ a lot.</p>
-<div class="t"><table><tr><th>Bitrate</th><th>15 seconds</th><th>30 seconds</th><th>60 seconds</th></tr>
-<tr><td>500 kbit/s</td><td>0.9 MB</td><td>1.9 MB</td><td>3.8 MB</td></tr>
-<tr><td>1000 kbit/s</td><td>1.9 MB</td><td>3.8 MB</td><td>7.5 MB</td></tr>
-<tr><td>2000 kbit/s</td><td>3.8 MB</td><td>7.5 MB</td><td>15 MB</td></tr></table></div>
-<p>For comparison, two ordinary clips we measured were 0.77 MB for 11 seconds and 3.3 MB for 24 seconds.</p>
-<h2>Shape and safe area</h2>
-<ul><li>The usual shape is 9:16, for example 1080 by 1920 pixels.</li><li>Keep text out of the lowest fifth and away from the right edge. Apps place buttons there.</li><li>On a wide screen an upright clip fills about a third of the width. That is normal and not an error.</li></ul>
-<h2>Saving a clip</h2>
-<ol><li>Open the public post and choose Share, then Copy link.</li><li>Paste the link into a <a href="https://www.tiknova.digital/">TikTok downloader free</a> of charge in your browser. TikNova, which we run, works without an account.</li><li>Compare the files on offer and save the one that fits the first table.</li></ol>
-<p>Saving a public clip for yourself is one thing, publishing it again is another. Ask the creator before you reuse it and always give the name. Private posts cannot be read from outside, and any site that asks for your password to try should be closed at once.</p>
-<h2>It does not play. What now?</h2>
-<div class="t"><table><tr><th>What you see</th><th>Likely reason</th><th>What helps</th></tr>
-<tr><td>Sound, but a black picture</td><td>The device cannot read H.265</td><td>Take the normal H.264 file</td></tr>
-<tr><td>It stutters</td><td>The file is too heavy for the device</td><td>Take the smaller version</td></tr>
-<tr><td>No sound</td><td>The sound was muted on the platform</td><td>Play the post in the app and compare</td></tr>
-<tr><td>The file is only a few kilobytes</td><td>An error page was saved</td><td>Copy the link again and repeat</td></tr>
-<tr><td>It lies on its side</td><td>The program ignores the rotation note</td><td>Rotate once in the gallery and save</td></tr>
-<tr><td>The name ends in .exe or .apk</td><td>It is not a video</td><td>Delete it and do not open it</td></tr></table></div>
-<h2>Small dictionary</h2>
-<dl><dt>Codec</dt><dd>The method used to pack the picture or the sound. H.264 and H.265 are for pictures, AAC and MP3 for sound.</dd>
-<dt>Container</dt><dd>The box around it. MP4 is a container, so two MP4 files can hold very different things.</dd>
-<dt>Bitrate</dt><dd>How much data is used for each second. More movement needs more.</dd>
-<dt>Frame rate</dt><dd>Pictures per second. Most clips use 30, some use 60.</dd>
-<dt>Watermark</dt><dd>A logo laid over the picture. It becomes part of the image and cannot be taken out cleanly afterwards.</dd></dl>
-<h2>Questions</h2>
-<h3>Is a higher resolution always better?</h3>
-<p>No. With too few bits a large picture looks worse than a small one. Compare the bitrate as well.</p>
-<h3>Does converting MP4 to another format improve it?</h3>
-<p>No. Each conversion loses a little. Convert only when a device refuses the file.</p>
-<h3>How many clips fit on a phone?</h3>
-<p>At 1000 kbit/s a clip of 30 seconds needs 3.8 MB, so one gigabyte holds about 260 of them.</p></main>
-<footer>Kept by the TikNova team. Contact: info@tiknova.digital. Last updated 20 December 2026. Written with the help of AI.</footer>
+<header><div class="wrap">
+<img class="logo" src="TikNova-LinkedIn-Logo.png" alt="TikNova logo" width="180">
+<h1>tiktok video downloader guide by TikNova</h1>
+<p class="lead">Save a public TikTok post in the format you actually need, keep the file easy to find, and respect the creator who made it.</p>
+</div></header>
+<main><div class="wrap">
+<p>TikNova is a <a href="https://www.tiknova.digital/">tiktok video downloader</a> for public posts. This page explains the practical choices behind a download: which link to copy, whether MP4, MP3 or photos fit your purpose, and what to check when a file does not play.</p>
+<div class="card"><h2>Quick answer</h2><p>Copy the share link from a public TikTok post, paste it into TikNova, choose MP4 for video, MP3 for audio only, or the photo option for a slideshow, then save and test the file. Never enter your TikTok password into a download tool.</p></div>
+<h2>How to download a public TikTok video</h2>
+<ol>
+<li>Open the public TikTok post and copy its share link.</li>
+<li>Paste the link into the download box and start the lookup.</li>
+<li>Review the available formats before saving anything.</li>
+<li>Choose MP4, MP3 or photos based on what you need.</li>
+<li>Save the file with a clear name and open it once to check picture and sound.</li>
+</ol>
+<p>If a copied link fails, copy it again from the post rather than editing it by hand. Remove accidental spaces at the start or end, and confirm that the post is still public.</p>
+<h2>MP4, MP3 or photo: choosing the right format</h2>
+<h3>MP4 for the complete video</h3>
+<p>MP4 keeps motion and sound together and plays on most phones and computers. A higher resolution version is sharper on a large screen, while a smaller version is faster to save and easier to store.</p>
+<h3>MP3 for audio only</h3>
+<p>MP3 is a sensible choice for a soundtrack, spoken clip or music reference. It is usually much smaller than video. Audio rights still matter, so do not place someone else's music in a commercial project without permission.</p>
+<h3>Photos for slideshow posts</h3>
+<p>Some posts are a sequence of still images. Saving each photo keeps captions and details readable. Check the full set after downloading because a slideshow can contain several frames.</p>
+<h2>Downloading without a watermark</h2>
+<p>A clean copy can be easier to archive, study or watch on a larger screen. It does not change ownership. Credit the creator when you refer to the work, ask before reposting or commercial use, and do not present another person's video as your own.</p>
+<h2>Public posts only</h2>
+<p>This guide covers public TikTok posts only. Private, deleted or restricted posts should not be accessed through a downloader. Respect privacy, creator rights and platform rules at every step.</p>
+<h2>Troubleshooting</h2>
+<ul>
+<li><strong>No result appears:</strong> check the connection, refresh the page and confirm the post is public.</li>
+<li><strong>The file will not play:</strong> save a standard MP4 option or update your media player.</li>
+<li><strong>The file is too large:</strong> choose a lower resolution or MP3 if you only need sound.</li>
+<li><strong>The post is a slideshow:</strong> look for photo files instead of a video file.</li>
+<li><strong>Sound is missing:</strong> confirm you selected a video format rather than a photo or muted preview.</li>
+</ul>
+<h2>FAQ</h2>
+<h3>Do I need to install software?</h3>
+<p>No. A browser based tool can process a public link without an extra app.</p>
+<h3>Can I download a private TikTok video?</h3>
+<p>No. Use public posts only and respect the creator's privacy settings.</p>
+<h3>Which format is best for sharing a reference?</h3>
+<p>MP4 is usually clearest for video. MP3 is better for sound only, and photos are best for slideshow posts.</p>
+<h3>Can I repost a video after downloading it?</h3>
+<p>Only with permission or another valid right. Downloading a file does not transfer copyright.</p>
+<h3>Why do file sizes differ?</h3>
+<p>Length, resolution and audio quality all affect size. Choose the smallest file that still looks and sounds clear for your purpose.</p>
+</div></main>
+<footer><div class="wrap">TikNova guide for responsible saving of public TikTok posts.</div></footer>
 </body>
 </html>
